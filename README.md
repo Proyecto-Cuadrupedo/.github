@@ -1,3 +1,4 @@
+.github
 # CHASKI · Open-source quadruped robot on ROS 2
 
 CHASKI is an open-source quadruped robotics platform developed jointly by **RAS Uniandes** (IEEE Robotics and Automation Society student chapter), **SinfonIA** and **Robocol** at Universidad de los Andes, Bogotá, Colombia. Our goal is a legged robot that other student chapters, research groups and schools can build, simulate and modify without starting from scratch.
